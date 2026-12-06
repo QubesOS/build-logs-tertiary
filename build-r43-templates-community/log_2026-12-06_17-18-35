@@ -1,0 +1,5 @@
+2026-12-06 17:18:35.210043 +0000 > starting log
+2026-12-06 17:18:35.213204 +0000 build-r43-templates-community: .[38;5;246m18:18:24 .[96m[qb] .[38;5;246m> starting build with log.[0m
+2026-12-06 17:18:35.213236 +0000 build-r43-templates-community: .[38;5;246m18:18:24 .[96m[qb.template.kicksecure-18] .[0mkicksecure-18: Already published to 'templates-community'..[0m
+2026-12-06 17:18:35.213247 +0000 build-r43-templates-community: .[38;5;246m18:18:25 .[96m[qb] .[38;5;246m> done.[0m
+2026-12-06 17:18:35.213255 +0000 > closing log
