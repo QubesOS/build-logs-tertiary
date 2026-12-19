@@ -1,0 +1,24 @@
+2026-12-19 18:16:00.308239 +0000 > starting log
+2026-12-19 18:16:00.308532 +0000 build-r43-templates-community: .[38;5;246m19:16:00 .[96m[qb] .[38;5;246m> starting build with log.[0m
+2026-12-19 18:16:00.308557 +0000 build-r43-templates-community: .[38;5;246m19:16:00 .[96m[qb] .[38;5;246m>> args:.[0m
+2026-12-19 18:16:00.308568 +0000 build-r43-templates-community: .[38;5;246m19:16:00 .[96m[qb] .[38;5;246m>>   ().[0m
+2026-12-19 18:16:00.308575 +0000 build-r43-templates-community: .[38;5;246m19:16:00 .[96m[qb] .[38;5;246m>> component:.[0m
+2026-12-19 18:16:00.308583 +0000 build-r43-templates-community: .[38;5;246m19:16:00 .[96m[qb] .[38;5;246m>>   builder-archlinux.[0m
+2026-12-19 18:16:00.308591 +0000 build-r43-templates-community: .[38;5;246m19:16:00 .[96m[qb] .[38;5;246m>>     commit-hash: 02f6d3b47785f9bb79a0ccab7f2cb507cc016f39.[0m
+2026-12-19 18:16:00.308603 +0000 build-r43-templates-community: .[38;5;246m19:16:00 .[96m[qb] .[38;5;246m>>     source-hash: b76dd602cf28aab1a69fdf98ac56e2d7cf010d8fd92cc551694364cdd51ed1642fc6dd951466536d45bb2e5417d373f8fc0827c004b2d18c0b422a7da2c3fa5c.[0m
+2026-12-19 18:16:00.308616 +0000 build-r43-templates-community: .[38;5;246m19:16:00 .[96m[qb] .[38;5;246m>> distributions:.[0m
+2026-12-19 18:16:00.308623 +0000 build-r43-templates-community: .[38;5;246m19:16:00 .[96m[qb] .[38;5;246m>>   [].[0m
+2026-12-19 18:16:00.308629 +0000 build-r43-templates-community: .[38;5;246m19:16:00 .[96m[qb] .[0mRunning stages: fetch.[0m
+2026-12-19 18:16:00.308637 +0000 build-r43-templates-community: .[38;5;246m19:16:00 .[96m[qb.fetch.builder-archlinux] .[0mbuilder-archlinux: source already fetched. Updating..[0m
+2026-12-19 18:16:10.240957 +0000 build-r43-templates-community: .[38;5;246m19:16:10 .[96m[qb.fetch.builder-archlinux.fetch] .[0mUsing executor qubes:disp3974..[0m
+2026-12-19 18:16:10.241029 +0000 build-r43-templates-community: .[38;5;246m19:16:10 .[96m[qb.fetch.builder-archlinux.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp3974 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd /builder && /builder/plugins/fetch/scripts/get-and-verify-source.py https://github.com/QubesOS/qubes-builder-archlinux.git /builder/builder-archlinux /builder/keyring /builder/plugins/fetch/keys --git-branch main --minimum-distinct-maintainers 1 --maintainer 0064428F455451B3EBE78A7F063938BA42CFA724 --maintainer 274E12AB03F2FE293765FC06DA0434BC706E1FCF'.[0m
+2026-12-19 18:16:12.823076 +0000 build-r43-templates-community: .[38;5;246m19:16:12 .[96m[qb.fetch.builder-archlinux.fetch] .[38;5;246m--> Verifying tags....[0m
+2026-12-19 18:16:12.823131 +0000 build-r43-templates-community: .[38;5;246m19:16:12 .[96m[qb.fetch.builder-archlinux.fetch] .[38;5;246m---> Good tag 53dfc827acf4c23c23598db5931f31e48e0f3a4a..[0m
+2026-12-19 18:16:12.823145 +0000 build-r43-templates-community: .[38;5;246m19:16:12 .[96m[qb.fetch.builder-archlinux.fetch] .[38;5;246mEnough distinct tag signatures. Found 1, mandatory minimum is 1..[0m
+2026-12-19 18:16:12.823166 +0000 build-r43-templates-community: .[38;5;246m19:16:12 .[96m[qb.fetch.builder-archlinux.fetch] .[38;5;246m--> Merging....[0m
+2026-12-19 18:16:14.989680 +0000 build-r43-templates-community: .[38;5;246m19:16:14 .[96m[qb.fetch.builder-archlinux] .[0mLog file: /home/user/builder-templates-community-r4.3/logs/20261219T181600-builder-archlinux.log.[0m
+2026-12-19 18:16:14.995221 +0000 build-r43-templates-community: .[38;5;246m19:16:14 .[96m[qb.fetch.builder-archlinux] .[38;5;246m['cd -- /builder', "git -C /builder/builder-archlinux rev-parse 'HEAD^{}' >> hash", "git -C /builder/builder-archlinux tag --points-at HEAD --list 'v*' >> vtags"].[0m
+2026-12-19 18:16:25.568996 +0000 build-r43-templates-community: .[38;5;246m19:16:25 .[96m[qb.fetch.builder-archlinux.fetch] .[0mUsing executor qubes:disp5359..[0m
+2026-12-19 18:16:25.569056 +0000 build-r43-templates-community: .[38;5;246m19:16:25 .[96m[qb.fetch.builder-archlinux.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp5359 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd -- /builder && git -C /builder/builder-archlinux rev-parse '"'"'HEAD^{}'"'"' >> hash && git -C /builder/builder-archlinux tag --points-at HEAD --list '"'"'v*'"'"' >> vtags'.[0m
+2026-12-19 18:16:28.374457 +0000 build-r43-templates-community: .[38;5;246m19:16:28 .[96m[qb] .[38;5;246m> done.[0m
+2026-12-19 18:16:28.374508 +0000 > closing log
