@@ -1,0 +1,21 @@
+2026-12-19 18:16:30.680018 +0000 > starting log
+2026-12-19 18:16:30.680275 +0000 build-rdev-templates-community: .[38;5;246m19:16:30 .[96m[qb] .[38;5;246m> starting build with log.[0m
+2026-12-19 18:16:30.680298 +0000 build-rdev-templates-community: .[38;5;246m19:16:30 .[96m[qb] .[38;5;246m>> args:.[0m
+2026-12-19 18:16:30.680308 +0000 build-rdev-templates-community: .[38;5;246m19:16:30 .[96m[qb] .[38;5;246m>>   ().[0m
+2026-12-19 18:16:30.680316 +0000 build-rdev-templates-community: .[38;5;246m19:16:30 .[96m[qb] .[38;5;246m>> component:.[0m
+2026-12-19 18:16:30.680323 +0000 build-rdev-templates-community: .[38;5;246m19:16:30 .[96m[qb] .[38;5;246m>>   builder-archlinux.[0m
+2026-12-19 18:16:30.680331 +0000 build-rdev-templates-community: .[38;5;246m19:16:30 .[96m[qb] .[38;5;246m>>     commit-hash: 15378956eba95b37273347f8cc7c83a6d1956f3e.[0m
+2026-12-19 18:16:30.680343 +0000 build-rdev-templates-community: .[38;5;246m19:16:30 .[96m[qb] .[38;5;246m>>     source-hash: de82c446d5217caa48ba3ce043c28aa4f9d2c9f5f9ab4697dcb463e56eb3ddcbaeb736163c6f76a917b10bd67017dfcf6c1a38623c4c7632f6f566d86c4a7aa2.[0m
+2026-12-19 18:16:30.680355 +0000 build-rdev-templates-community: .[38;5;246m19:16:30 .[96m[qb] .[38;5;246m>> distributions:.[0m
+2026-12-19 18:16:30.680362 +0000 build-rdev-templates-community: .[38;5;246m19:16:30 .[96m[qb] .[38;5;246m>>   [].[0m
+2026-12-19 18:16:30.680368 +0000 build-rdev-templates-community: .[38;5;246m19:16:30 .[96m[qb] .[0mRunning stages: fetch.[0m
+2026-12-19 18:16:30.680376 +0000 build-rdev-templates-community: .[38;5;246m19:16:30 .[96m[qb.fetch.builder-archlinux] .[0mbuilder-archlinux: source already fetched. Updating..[0m
+2026-12-19 18:16:39.747999 +0000 build-rdev-templates-community: .[38;5;246m19:16:39 .[96m[qb.fetch.builder-archlinux.fetch] .[0mUsing executor qubes:disp5834..[0m
+2026-12-19 18:16:39.748064 +0000 build-rdev-templates-community: .[38;5;246m19:16:39 .[96m[qb.fetch.builder-archlinux.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp5834 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd /builder && /builder/plugins/fetch/scripts/get-and-verify-source.py https://github.com/QubesOS/qubes-builder-archlinux.git /builder/builder-archlinux /builder/keyring /builder/plugins/fetch/keys --git-branch main --minimum-distinct-maintainers 1 --maintainer 0064428F455451B3EBE78A7F063938BA42CFA724 --maintainer 274E12AB03F2FE293765FC06DA0434BC706E1FCF'.[0m
+2026-12-19 18:16:41.447960 +0000 build-rdev-templates-community: .[38;5;246m19:16:41 .[96m[qb.fetch.builder-archlinux.fetch] .[38;5;246m--> Verifying tags....[0m
+2026-12-19 18:16:41.448010 +0000 build-rdev-templates-community: .[38;5;246m19:16:41 .[96m[qb.fetch.builder-archlinux.fetch] .[38;5;246m---> Good tag 53dfc827acf4c23c23598db5931f31e48e0f3a4a..[0m
+2026-12-19 18:16:41.448023 +0000 build-rdev-templates-community: .[38;5;246m19:16:41 .[96m[qb.fetch.builder-archlinux.fetch] .[38;5;246mEnough distinct tag signatures. Found 1, mandatory minimum is 1..[0m
+2026-12-19 18:16:41.448031 +0000 build-rdev-templates-community: .[38;5;246m19:16:41 .[96m[qb.fetch.builder-archlinux.fetch] .[38;5;246m--> Merging....[0m
+2026-12-19 18:16:43.013958 +0000 build-rdev-templates-community: .[38;5;246m19:16:42 .[96m[qb.fetch.builder-archlinux] .[0mLog file: /home/user/builder-templates-community-rdevel/logs/20261219T181630-builder-archlinux.log.[0m
+2026-12-19 18:16:43.023488 +0000 build-rdev-templates-community: .[38;5;246m19:16:43 .[96m[qb] .[38;5;246m> done.[0m
+2026-12-19 18:16:43.023521 +0000 > closing log
